@@ -1,0 +1,95 @@
+/* html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 15px;
+  background-color: darkgray;
+  height: 100%;
+}
+
+.col {
+  background-color: darkslateblue;
+} */
+
+/* .grid-container {
+    display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: 10px;
+  row-gap: 30px;
+}
+
+.grid-container div {
+    height: 100px;
+    background-color: darkblue;
+} */
+
+/* .grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 20px 1fr);
+  column-gap: 10px;
+}
+
+.grid-container div {
+  height: 100px;
+  background-color: darkblue;
+} */
+
+/* .grid-container {
+  display: grid;
+  grid-template-columns: 100px 100px; Only 2 explicit columns
+}
+
+.col {
+  background-color: burlywood;
+  border: 1px solid orangered;
+  padding: 0.5rem;
+  margin: 0.5rem;
+} */
+
+/* .grid-container {
+  display: grid;
+  grid-template-columns: minmax(150px, 300px) 1fr;
+  gap: 20px;
+}
+
+.grid-container > div {
+  background: crimson;
+  padding: 20px;
+  text-align: center;
+} */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
+  grid-template-rows: repeat(3, 100px); /* 3 equal rows */
+  gap: 10px;
+}
+
+.grid > div {
+  display: grid;
+  place-items: center;
+  background: crimson;
+  color: blue;
+  font-size: 4rem;
+}
+
+.item1 {
+  grid-column: 1 / span 2;
+}
+
+.item4 {
+  grid-column: 1 / span 3;
+}
+
+.item6 {
+  grid-column: 1 / span 2;
+}
+
+.item7 {
+  grid-column: 3 / span 2;
+}
